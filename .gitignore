@@ -1,0 +1,29 @@
+# Large media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+# Large data files
+*.hdf5
+*.h5
+*.npy
+*.npz
+*.pkl
+*.bin
+*.csv
+*.txt
+# macOS
+.DS_Store
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+venv/
+.venv/
+# IDE
+.idea/
+.vscode/
+
